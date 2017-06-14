@@ -1,0 +1,11 @@
+# Overall Structure
+The core UIOPS platform structure is a semi-modular design that allows users to utilize any step of the process independently with any data file that conforms to the [compressed binary], [decompressed image], [processed auto-analysis], and [size distribution] file structures used by the package.
+
+## Read Binary Step
+The read binary step takes the [native compressed probe basefiles] and decompresses them into netcdf [image files] built of data buffers that contain both particle images and header information slices.
+
+## Image Processing Step
+This step takes [decompressed image files] and generates [auto-analysis files] that store particle information (e.g. habit, rejection information, dimension, etc.) for each particle from the image files as well as location of the particles within the decompressed image file buffers.
+
+## Size Distribution Step
+This step takes [auto-analysis files] and flight data arrays for true air speed (TAS) and flight time and generates 1 Hz [size distribution files] with specified bin geometries over the duration of the flight data arrays.
