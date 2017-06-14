@@ -1,8 +1,8 @@
 # Overall Structure
-The core UIOPS platform structure is a semi-modular design that allows users to utilize any step of the process independently with any data file that conforms to the [compressed binary], [decompressed image], [processed auto-analysis], and [size distribution] file structures used by the package.
+The core UIOPS platform structure is a semi-modular design that allows users to utilize any step of the process independently with any data file that conforms to the [compressed binary](https://github.com/jjjjfrench/UW-UIOPS/wiki/Compressed-Basefiles), [decompressed image], [processed auto-analysis], and [size distribution] file structures used by the package.
 
 ## Read Binary Step
-The read binary step takes the [native compressed probe basefiles] and decompresses them into netcdf [image files] built of data buffers that contain both particle images and header information slices.
+The read binary step takes the [native compressed probe basefiles](https://github.com/jjjjfrench/UW-UIOPS/wiki/Compressed-Basefiles) and decompresses them into netcdf [image files] built of data buffers that contain both particle images and header information slices.
 
 ## Image Processing Step
 This step takes [decompressed image files] and generates [auto-analysis files] that store particle information (e.g. habit, rejection information, dimension, etc.) for each particle from the image files as well as location of the particles within the decompressed image file buffers.
