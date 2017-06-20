@@ -3,6 +3,7 @@ The processed auto-analysis files contain derived information from individual pa
 
 ## Variables
 All variables are stored as doubles.
+
 | Name | Dimension(s) | Description |
 | --- | --- | --- |
 | Time_in_seconds | time | Arrival time of particles’ leading edge |
