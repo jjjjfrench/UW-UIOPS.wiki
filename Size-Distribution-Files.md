@@ -3,15 +3,17 @@ Generated size distribution files are 1 Hz files containing particle size distri
 
 ## Dimensions
 
-| Name | Description |
-| CIPcorrlen | Bins |
-| CIParealen | Area ratio bins |
-| Time | 1 second time locations |
-| Habit | Particle habits |
+ Name | Description 
+--- | ---
+ CIPcorrlen | Bins 
+ CIParealen | Area ratio bins 
+ Time | 1 second time locations 
+ Habit | Particle habits 
 
 ## Variables
 
 Name | Dimension(s) | Description
+--- | --- | ---
 time | Time | Time in HHMMSS
 bin_min, _max, _mid | CIPcorrlen | Min, max, and mid point of bin locations (mm)
 bin_dD | CIPcorrlen | Width of bin (mm)
